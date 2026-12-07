@@ -1,0 +1,79 @@
+Search: custom
+Degree rules: P3=* P4=* P5=* P6=0 P7=0-2
+Vertex bounds: 4 to automatic | Mode: plots
+Output directory: /home/steve/gh/pvector-atlas/graphs/curr
+Candidate vertex counts: 4 5 6 7 8 9 10 11 12 13 14 15 16
+Vector entries: P3 through P7
+Command: /home/steve/gh/pvector-atlas/plantri -h 4
+plantri: 1 triangulations written to stdout; cpu=0.00 sec
+n=4  total=1
+  P = (4, 0, 0, 0, 0) | P3=4 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 5
+plantri: 1 triangulations written to stdout; cpu=0.00 sec
+n=5  total=1
+  P = (2, 3, 0, 0, 0) | P3=2, P4=3 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 6
+plantri: 2 triangulations written to stdout; cpu=0.00 sec
+n=6  total=2
+  P = (0, 6, 0, 0, 0) | P4=6 | realizations=1
+  P = (2, 2, 2, 0, 0) | P3=2, P4=2, P5=2 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 7
+plantri: 5 triangulations written to stdout; cpu=0.00 sec
+n=7  total=2
+  P = (0, 5, 2, 0, 0) | P4=5, P5=2 | realizations=1
+  P = (1, 3, 3, 0, 0) | P3=1, P4=3, P5=3 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 8
+plantri: 14 triangulations written to stdout; cpu=0.00 sec
+n=8  total=4
+  P = (0, 4, 4, 0, 0) | P4=4, P5=4 | realizations=1
+  P = (2, 0, 6, 0, 0) | P3=2, P5=6 | realizations=1
+  P = (2, 2, 3, 0, 1) | P3=2, P4=2, P5=3, P7=1 | realizations=1
+  P = (2, 4, 0, 0, 2) | P3=2, P4=4, P7=2 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 9
+plantri: 50 triangulations written to stdout; cpu=0.00 sec
+n=9  total=7
+  P = (0, 3, 6, 0, 0) | P4=3, P5=6 | realizations=1
+  P = (0, 7, 0, 0, 2) | P4=7, P7=2 | realizations=1
+  P = (1, 5, 1, 0, 2) | P3=1, P4=5, P5=1, P7=2 | realizations=1
+  P = (2, 1, 5, 0, 1) | P3=2, P4=1, P5=5, P7=1 | realizations=1
+  P = (2, 3, 2, 0, 2) | P3=2, P4=3, P5=2, P7=2 | realizations=2
+  P = (3, 1, 3, 0, 2) | P3=3, P4=1, P5=3, P7=2 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 10
+plantri: 233 triangulations written to stdout; cpu=0.00 sec
+n=10  total=12
+  P = (0, 2, 8, 0, 0) | P4=2, P5=8 | realizations=1
+  P = (0, 6, 2, 0, 2) | P4=6, P5=2, P7=2 | realizations=2
+  P = (1, 2, 6, 0, 1) | P3=1, P4=2, P5=6, P7=1 | realizations=1
+  P = (1, 4, 3, 0, 2) | P3=1, P4=4, P5=3, P7=2 | realizations=2
+  P = (2, 2, 4, 0, 2) | P3=2, P4=2, P5=4, P7=2 | realizations=6
+Command: /home/steve/gh/pvector-atlas/plantri -h 11
+plantri: 1249 triangulations written to stdout; cpu=0.00 sec
+n=11  total=9
+  P = (0, 5, 4, 0, 2) | P4=5, P5=4, P7=2 | realizations=2
+  P = (1, 3, 5, 0, 2) | P3=1, P4=3, P5=5, P7=2 | realizations=6
+  P = (2, 1, 6, 0, 2) | P3=2, P4=1, P5=6, P7=2 | realizations=1
+Command: /home/steve/gh/pvector-atlas/plantri -h 12
+plantri: 7595 triangulations written to stdout; cpu=0.02 sec
+n=12  total=10
+  P = (0, 0, 12, 0, 0) | P5=12 | realizations=1
+  P = (0, 4, 6, 0, 2) | P4=4, P5=6, P7=2 | realizations=5
+  P = (1, 2, 7, 0, 2) | P3=1, P4=2, P5=7, P7=2 | realizations=2
+  P = (2, 0, 8, 0, 2) | P3=2, P5=8, P7=2 | realizations=2
+Command: /home/steve/gh/pvector-atlas/plantri -h 13
+plantri: 49566 triangulations written to stdout; cpu=0.05 sec
+n=13  total=4
+  P = (0, 3, 8, 0, 2) | P4=3, P5=8, P7=2 | realizations=2
+  P = (1, 1, 9, 0, 2) | P3=1, P4=1, P5=9, P7=2 | realizations=2
+Command: /home/steve/gh/pvector-atlas/plantri -h 14
+plantri: 339722 triangulations written to stdout; cpu=0.34 sec
+n=14  total=2
+  P = (0, 2, 10, 0, 2) | P4=2, P5=10, P7=2 | realizations=2
+Command: /home/steve/gh/pvector-atlas/plantri -h 15
+plantri: 2406841 triangulations written to stdout; cpu=2.44 sec
+n=15  total=0
+Command: /home/steve/gh/pvector-atlas/plantri -h 16
+plantri: 17490241 triangulations written to stdout; cpu=17.14 sec
+n=16  total=1
+  P = (0, 0, 14, 0, 2) | P5=14, P7=2 | realizations=1
+Saved /home/steve/gh/pvector-atlas/graphs/curr/graphs.jsonl
+Status: complete

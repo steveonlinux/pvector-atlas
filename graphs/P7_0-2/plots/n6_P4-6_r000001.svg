@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 770">
+<rect width="100%" height="100%" fill="white"/>
+<title>n6-g000002 | P-vector (0, 6, 0, 0, 0)</title>
+<g stroke="#416176" fill="none">
+<path d="M36.0 650.0 L764.0 650.0"/>
+<path d="M36.0 650.0 L400.0 42.0"/>
+<path d="M36.0 650.0 L327.2 406.8"/>
+<path d="M36.0 650.0 L400.0 528.4"/>
+<path d="M764.0 650.0 L400.0 528.4"/>
+<path d="M764.0 650.0 L472.8 406.8"/>
+<path d="M764.0 650.0 L400.0 42.0"/>
+<path d="M400.0 42.0 L472.8 406.8"/>
+<path d="M400.0 42.0 L327.2 406.8"/>
+<path d="M327.2 406.8 L472.8 406.8"/>
+<path d="M327.2 406.8 L400.0 528.4"/>
+<path d="M400.0 528.4 L472.8 406.8"/>
+</g><g text-anchor="middle" font-family="sans-serif">
+<g><title>Vertex 1, degree 4</title><circle cx="36.0" cy="650.0" r="13" fill="#153f55"/><text x="36.0" y="650.0" dy=".34em" font-size="13" fill="white">1</text></g>
+<g><title>Vertex 2, degree 4</title><circle cx="764.0" cy="650.0" r="13" fill="#153f55"/><text x="764.0" y="650.0" dy=".34em" font-size="13" fill="white">2</text></g>
+<g><title>Vertex 3, degree 4</title><circle cx="400.0" cy="42.0" r="13" fill="#153f55"/><text x="400.0" y="42.0" dy=".34em" font-size="13" fill="white">3</text></g>
+<g><title>Vertex 6, degree 4</title><circle cx="472.8" cy="406.8" r="13" fill="#153f55"/><text x="472.8" y="406.8" dy=".34em" font-size="13" fill="white">6</text></g>
+<g><title>Vertex 5, degree 4</title><circle cx="400.0" cy="528.4" r="13" fill="#153f55"/><text x="400.0" y="528.4" dy=".34em" font-size="13" fill="white">5</text></g>
+<g><title>Vertex 4, degree 4</title><circle cx="327.2" cy="406.8" r="13" fill="#153f55"/><text x="327.2" y="406.8" dy=".34em" font-size="13" fill="white">4</text></g>
+<text x="400" y="695" font-size="15">n6-g000002  |  Realization 1 of this P-vector</text>
+<text x="400" y="717" font-size="15">P3 through P7 = (0, 6, 0, 0, 0)</text>
+<text x="400" y="739" font-size="15">Vertex counts: degree 4: 6</text>
+</g></svg>

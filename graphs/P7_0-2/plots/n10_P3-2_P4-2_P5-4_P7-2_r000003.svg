@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 770">
+<rect width="100%" height="100%" fill="white"/>
+<title>n10-g000003 | P-vector (2, 2, 4, 0, 2)</title>
+<g stroke="#416176" fill="none">
+<path d="M36.0 650.0 L764.0 650.0"/>
+<path d="M36.0 650.0 L400.0 42.0"/>
+<path d="M36.0 650.0 L261.5217391304348 418.69565217391306"/>
+<path d="M36.0 650.0 L217.08695652173913 531.551839464883"/>
+<path d="M36.0 650.0 L162.0 579.8461538461538"/>
+<path d="M36.0 650.0 L232.91304347826087 557.9866220735786"/>
+<path d="M36.0 650.0 L356.4782608695652 577.304347826087"/>
+<path d="M764.0 650.0 L356.4782608695652 577.304347826087"/>
+<path d="M764.0 650.0 L393.0 451.2307692307692"/>
+<path d="M764.0 650.0 L519.0 381.0769230769231"/>
+<path d="M764.0 650.0 L400.0 42.0"/>
+<path d="M400.0 42.0 L519.0 381.0769230769231"/>
+<path d="M400.0 42.0 L393.0 451.2307692307692"/>
+<path d="M400.0 42.0 L261.5217391304348 418.69565217391306"/>
+<path d="M261.5217391304348 418.69565217391306 L393.0 451.2307692307692"/>
+<path d="M261.5217391304348 418.69565217391306 L217.08695652173913 531.551839464883"/>
+<path d="M217.08695652173913 531.551839464883 L393.0 451.2307692307692"/>
+<path d="M217.08695652173913 531.551839464883 L232.91304347826087 557.9866220735786"/>
+<path d="M217.08695652173913 531.551839464883 L162.0 579.8461538461538"/>
+<path d="M162.0 579.8461538461538 L232.91304347826087 557.9866220735786"/>
+<path d="M232.91304347826087 557.9866220735786 L393.0 451.2307692307692"/>
+<path d="M232.91304347826087 557.9866220735786 L356.4782608695652 577.304347826087"/>
+<path d="M356.4782608695652 577.304347826087 L393.0 451.2307692307692"/>
+<path d="M393.0 451.2307692307692 L519.0 381.0769230769231"/>
+</g><g text-anchor="middle" font-family="sans-serif">
+<g><title>Vertex 1, degree 7</title><circle cx="36.0" cy="650.0" r="13" fill="#153f55"/><text x="36.0" y="650.0" dy=".34em" font-size="13" fill="white">1</text></g>
+<g><title>Vertex 2, degree 5</title><circle cx="764.0" cy="650.0" r="13" fill="#153f55"/><text x="764.0" y="650.0" dy=".34em" font-size="13" fill="white">2</text></g>
+<g><title>Vertex 3, degree 5</title><circle cx="400.0" cy="42.0" r="13" fill="#153f55"/><text x="400.0" y="42.0" dy=".34em" font-size="13" fill="white">3</text></g>
+<g><title>Vertex 10, degree 3</title><circle cx="519.0" cy="381.0769230769231" r="13" fill="#153f55"/><text x="519.0" y="381.0769230769231" dy=".34em" font-size="13" fill="white">10</text></g>
+<g><title>Vertex 9, degree 7</title><circle cx="393.0" cy="451.2307692307692" r="13" fill="#153f55"/><text x="393.0" y="451.2307692307692" dy=".34em" font-size="13" fill="white">9</text></g>
+<g><title>Vertex 8, degree 4</title><circle cx="356.4782608695652" cy="577.304347826087" r="13" fill="#153f55"/><text x="356.4782608695652" y="577.304347826087" dy=".34em" font-size="13" fill="white">8</text></g>
+<g><title>Vertex 7, degree 5</title><circle cx="232.91304347826087" cy="557.9866220735786" r="7.394425939289984" fill="#153f55"/><text x="232.91304347826087" y="557.9866220735786" dy=".34em" font-size="7.394425939289984" fill="white">7</text></g>
+<g><title>Vertex 6, degree 3</title><circle cx="162.0" cy="579.8461538461538" r="13" fill="#153f55"/><text x="162.0" y="579.8461538461538" dy=".34em" font-size="13" fill="white">6</text></g>
+<g><title>Vertex 5, degree 5</title><circle cx="217.08695652173913" cy="531.551839464883" r="7.394425939289984" fill="#153f55"/><text x="217.08695652173913" y="531.551839464883" dy=".34em" font-size="7.394425939289984" fill="white">5</text></g>
+<g><title>Vertex 4, degree 4</title><circle cx="261.5217391304348" cy="418.69565217391306" r="13" fill="#153f55"/><text x="261.5217391304348" y="418.69565217391306" dy=".34em" font-size="13" fill="white">4</text></g>
+<text x="400" y="695" font-size="15">n10-g000003  |  Realization 3 of this P-vector</text>
+<text x="400" y="717" font-size="15">P3 through P7 = (2, 2, 4, 0, 2)</text>
+<text x="400" y="739" font-size="15">Vertex counts: degree 3: 2, degree 4: 2, degree 5: 4, degree 7: 2</text>
+</g></svg>

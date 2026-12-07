@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 770">
+<rect width="100%" height="100%" fill="white"/>
+<title>n7-g000002 | P-vector (1, 3, 3, 0, 0)</title>
+<g stroke="#416176" fill="none">
+<path d="M36.0 650.0 L764.0 650.0"/>
+<path d="M36.0 650.0 L400.0 42.0"/>
+<path d="M36.0 650.0 L346.47058823529414 417.52941176470586"/>
+<path d="M36.0 650.0 L444.6078431372549 539.7254901960785"/>
+<path d="M764.0 650.0 L444.6078431372549 539.7254901960785"/>
+<path d="M764.0 650.0 L571.2941176470588 542.7058823529412"/>
+<path d="M764.0 650.0 L505.27450980392155 438.3921568627451"/>
+<path d="M764.0 650.0 L400.0 42.0"/>
+<path d="M400.0 42.0 L505.27450980392155 438.3921568627451"/>
+<path d="M400.0 42.0 L346.47058823529414 417.52941176470586"/>
+<path d="M346.47058823529414 417.52941176470586 L505.27450980392155 438.3921568627451"/>
+<path d="M346.47058823529414 417.52941176470586 L444.6078431372549 539.7254901960785"/>
+<path d="M444.6078431372549 539.7254901960785 L505.27450980392155 438.3921568627451"/>
+<path d="M444.6078431372549 539.7254901960785 L571.2941176470588 542.7058823529412"/>
+<path d="M571.2941176470588 542.7058823529412 L505.27450980392155 438.3921568627451"/>
+</g><g text-anchor="middle" font-family="sans-serif">
+<g><title>Vertex 1, degree 4</title><circle cx="36.0" cy="650.0" r="13" fill="#153f55"/><text x="36.0" y="650.0" dy=".34em" font-size="13" fill="white">1</text></g>
+<g><title>Vertex 2, degree 5</title><circle cx="764.0" cy="650.0" r="13" fill="#153f55"/><text x="764.0" y="650.0" dy=".34em" font-size="13" fill="white">2</text></g>
+<g><title>Vertex 3, degree 4</title><circle cx="400.0" cy="42.0" r="13" fill="#153f55"/><text x="400.0" y="42.0" dy=".34em" font-size="13" fill="white">3</text></g>
+<g><title>Vertex 7, degree 5</title><circle cx="505.27450980392155" cy="438.3921568627451" r="13" fill="#153f55"/><text x="505.27450980392155" y="438.3921568627451" dy=".34em" font-size="13" fill="white">7</text></g>
+<g><title>Vertex 6, degree 3</title><circle cx="571.2941176470588" cy="542.7058823529412" r="13" fill="#153f55"/><text x="571.2941176470588" y="542.7058823529412" dy=".34em" font-size="13" fill="white">6</text></g>
+<g><title>Vertex 5, degree 5</title><circle cx="444.6078431372549" cy="539.7254901960785" r="13" fill="#153f55"/><text x="444.6078431372549" y="539.7254901960785" dy=".34em" font-size="13" fill="white">5</text></g>
+<g><title>Vertex 4, degree 4</title><circle cx="346.47058823529414" cy="417.52941176470586" r="13" fill="#153f55"/><text x="346.47058823529414" y="417.52941176470586" dy=".34em" font-size="13" fill="white">4</text></g>
+<text x="400" y="695" font-size="15">n7-g000002  |  Realization 1 of this P-vector</text>
+<text x="400" y="717" font-size="15">P3 through P7 = (1, 3, 3, 0, 0)</text>
+<text x="400" y="739" font-size="15">Vertex counts: degree 3: 1, degree 4: 3, degree 5: 3</text>
+</g></svg>
